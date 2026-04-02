@@ -5,12 +5,173 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>frontend-startup</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body class="bg-gray-100">
-    <div class="flex items-center justify-center h-screen">
-      <h4 class="text-8xl font-bold text-red-400">Tailwind is Working 🚀</h4>
-    </div>
+  <body class="bg-gray-100 font-[Inter]">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold text-blue-600">DevUI</h1>
 
+        <ul class="hidden md:flex space-x-8 font-medium">
+          <li><a href="#" class="hover:text-blue-600">Home</a></li>
+          <li><a href="#" class="hover:text-blue-600">Features</a></li>
+          <li><a href="#" class="hover:text-blue-600">Pricing</a></li>
+          <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+        </ul>
+
+        <button
+          class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700"
+        >
+          Login
+        </button>
+        <div class="relative">
+          <button
+            onclick="toggleDropdown()"
+            class="w-10 h-10 bg-gray-300 rounded-full"
+          ></button>
+
+          <div
+            id="dropdownMenu"
+            class="hidden absolute right-0 mt-3 w-56 bg-white shadow-lg rounded-lg"
+          >
+            <ul class="text-sm text-gray-600">
+              <li class="px-4 py-2 hover:bg-gray-100">New user registered</li>
+
+              <li class="px-4 py-2 hover:bg-gray-100">Server restarted</li>
+
+              <li class="px-4 py-2 hover:bg-gray-100">New order placed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gray-50 py-20">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div>
+          <h1 class="text-5xl font-bold leading-tight text-gray-800">
+            Build Modern Websites Faster 🚀
+          </h1>
+
+          <p class="mt-6 text-gray-600 text-lg">
+            Create professional admin dashboards and landing pages using
+            Tailwind CSS.
+          </p>
+
+          <div class="mt-6 flex gap-4">
+            <button
+              class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700"
+            >
+              Get Started
+            </button>
+
+            <button
+              class="border border-gray-400 px-6 py-3 rounded-lg hover:bg-gray-100"
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
+            class="rounded-xl shadow-lg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold text-gray-800">Powerful Features</h2>
+
+        <p class="mt-4 text-gray-500">
+          Everything you need to build scalable frontend apps
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-8 mt-12">
+          <div class="bg-white shadow-md p-6 rounded-xl">
+            <h3 class="text-xl font-semibold mb-2">Reusable Components</h3>
+            <p class="text-gray-600">
+              Build once and reuse everywhere in your projects.
+            </p>
+          </div>
+
+          <div class="bg-white shadow-md p-6 rounded-xl">
+            <h3 class="text-xl font-semibold mb-2">Responsive Layout</h3>
+            <p class="text-gray-600">
+              Works perfectly across mobile, tablet and desktop.
+            </p>
+          </div>
+
+          <div class="bg-white shadow-md p-6 rounded-xl">
+            <h3 class="text-xl font-semibold mb-2">Modern UI Design</h3>
+            <p class="text-gray-600">
+              Clean, minimal and production-ready interface.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-blue-600 text-white py-16">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold">Ready to build your next project?</h2>
+
+        <p class="mt-4">Start creating professional UI templates today.</p>
+
+        <button
+          class="mt-6 bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100"
+        >
+          Get Started Now
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+        <div>
+          <h2 class="text-xl font-bold text-white">DevUI</h2>
+          <p class="mt-3">Build modern UI templates using Tailwind CSS.</p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-white">Quick Links</h3>
+          <ul class="mt-3 space-y-2">
+            <li><a href="#" class="hover:text-white">Home</a></li>
+            <li><a href="#" class="hover:text-white">Features</a></li>
+            <li><a href="#" class="hover:text-white">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold text-white">Contact</h3>
+          <p class="mt-3">support@devui.com</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-10 text-sm text-gray-500">
+        © 2026 DevUI. All rights reserved.
+      </div>
+    </footer>
     <script type="module" src="./src/main.js"></script>
+    <script>
+      function toggleDropdown() {
+        document.getElementById("dropdownMenu").classList.toggle("hidden");
+      }
+    </script>
   </body>
 </html>
